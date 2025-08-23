@@ -1,18 +1,17 @@
-name: Deploy Notion Static Site
+name: Notion Site Build and Deploy
 
 on:
   push:
     branches:
-      - main  # 你想觸發部署的分支名稱
+      - main
 
 jobs:
-  build:
+  build-and-deploy:
     runs-on: ubuntu-latest
-    env:
-      NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}  # 從 GitHub Secrets 設定的環境變數讀取 PAGE_ID
-
+    permissions:
+      contents: write
     steps:
-      - name: Checkout repository
+      - name: Checkout repository content
         uses: actions/checkout@v3
 
       - name: Set up Python
@@ -21,14 +20,17 @@ jobs:
           python-version: '3.x'
 
       - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          # 如果有 requirements.txt 就安裝
-          if [ -f requirements.txt ]; then pip install -r requirements.txt; fi
+        run: pip install requests
 
-      - name: Run Notion Static Site generator
+      - name: Run script to generate HTML from Notion
+        env:
+          NOTION_PAGE_ID: ${{ secrets.NOTION_PAGE_ID }}
         run: python main.py
 
-      # 你可以在這裡加入將生成的 index.html 部署到 gh-pages 分支的步驟
-      # 或是部署到 GitHub Pages 的其他服務
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./
+          publish_branch: gh-pages
 

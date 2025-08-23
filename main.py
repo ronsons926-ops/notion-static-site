@@ -98,10 +98,10 @@ def main():
 </html>"""
 
     # 6. 輸出
-    with open("output.html", "w", encoding="utf-8") as f:
+    with open("index.html", "w", encoding="utf-8") as f:
         f.write(page_html)
 
-    print("✅ 已生成 output.html，請用瀏覽器打開預覽")
+    print("✅ 已生成 index.html，請用瀏覽器打開預覽")
 
 if __name__ == "__main__":
     main()

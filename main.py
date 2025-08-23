@@ -3,9 +3,10 @@ import json
 import html
 
 #示範用網址：https://www.notion.so/TMUX-226c53c8ef4880c083c0c82c8b07e1bc
-PAGE_ID = "21d30a7e92ab80cb904be45259910647" # 把這行換成你的 Notion Page ID
-API_URL = f"https://notion-api.splitbee.io/v1/page/{PAGE_ID}"
+import os
 
+PAGE_ID = os.getenv("NOTION_PAGE_ID") # 把這行換成你的 Notion Page ID
+API_URL = f"https://notion-api.splitbee.io/v1/page/{PAGE_ID}"
 
 def fetch_notion_page(url):
     """向 splitbee/notion-api-worker 發 GET 請求，取得 JSON 資料"""
@@ -104,3 +105,6 @@ def main():
 
 if __name__ == "__main__":
     main()
+import os
+
+PAGE_ID = os.getenv("NOTION_PAGE_ID")

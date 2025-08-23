@@ -1,1 +1,4549 @@
-{}
+{
+  "24d09f59-4b11-80ca-91d5-fb703caaec90": {
+    "value": {
+      "id": "24d09f59-4b11-80ca-91d5-fb703caaec90",
+      "version": 152,
+      "type": "page",
+      "properties": {
+        "title": [
+          [
+            "114-2生藥(含中藥學)"
+          ]
+        ]
+      },
+      "content": [
+        "24d09f59-4b11-8085-b8cc-c04b910e7ad3"
+      ],
+      "format": {
+        "site_id": "25809f59-4b11-809f-a734-0079200453bb"
+      },
+      "permissions": [
+        {
+          "role": "editor",
+          "type": "user_permission",
+          "user_id": "2f9ef842-aca2-41fa-9c27-974b6c444216"
+        },
+        {
+          "role": "editor",
+          "type": "user_permission",
+          "user_id": "21dd872b-594c-817c-b404-0002e51b7456",
+          "invite_id": "24d09f59-4b11-8033-b07d-004c78f7c79b"
+        },
+        {
+          "role": "reader",
+          "type": "public_permission",
+          "is_site": true,
+          "added_timestamp": 1755960787579
+        }
+      ],
+      "created_time": 1755011485295,
+      "last_edited_time": 1755960783477,
+      "parent_id": "a109235d-b5cb-4539-8360-23c02c18beea",
+      "parent_table": "space",
+      "alive": true,
+      "space_id": "a109235d-b5cb-4539-8360-23c02c18beea",
+      "crdt_format_version": 1,
+      "crdt_data": {
+        "title": {
+          "r": "DlLaZWaQJJyRSEylCISfsw,\"start\",\"end\"",
+          "n": {
+            "DlLaZWaQJJyRSEylCISfsw,\"start\",\"end\"": {
+              "s": {
+                "x": "DlLaZWaQJJyRSEylCISfsw",
+                "i": [
+                  {
+                    "t": "s"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      1
+                    ],
+                    "o": "start",
+                    "l": 3,
+                    "c": "114"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      20
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      3
+                    ],
+                    "l": 2,
+                    "c": "-2"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      34
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": 1,
+                    "c": "生"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      37
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      34
+                    ],
+                    "l": 2,
+                    "c": "藥("
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      50
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      38
+                    ],
+                    "l": 1,
+                    "c": "含"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      46
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      38
+                    ],
+                    "l": -1
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      47
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      46
+                    ],
+                    "l": 1,
+                    "c": "中"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      51
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      47
+                    ],
+                    "l": 1,
+                    "c": "藥"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      55
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      51
+                    ],
+                    "l": 1,
+                    "c": "學"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      52
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      51
+                    ],
+                    "l": -3
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      48
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      47
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      42
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      38
+                    ],
+                    "l": -4
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      40
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      38
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      39
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      38
+                    ],
+                    "l": 1,
+                    "c": ")"
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      35
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      34
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      32
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      31
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -1
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      29
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      27
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      25
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -2
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      22
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      21
+                    ],
+                    "l": -3
+                  },
+                  {
+                    "t": "t",
+                    "i": [
+                      "G1_15AS0-_-n",
+                      4
+                    ],
+                    "o": [
+                      "G1_15AS0-_-n",
+                      3
+                    ],
+                    "l": -16
+                  },
+                  {
+                    "t": "e"
+                  }
+                ],
+                "l": ""
+              },
+              "c": []
+            }
+          }
+        }
+      }
+    },
+    "role": "reader"
+  },
+  "24d09f59-4b11-8085-b8cc-c04b910e7ad3": {
+    "value": {
+      "id": "24d09f59-4b11-8085-b8cc-c04b910e7ad3",
+      "version": 296,
+      "type": "collection_view",
+      "view_ids": [
+        "24d09f59-4b11-8090-8948-000ccd30d2ef"
+      ],
+      "collection_id": "24d09f59-4b11-803b-aae2-000bb48f8790",
+      "format": {
+        "collection_pointer": {
+          "id": "24d09f59-4b11-803b-aae2-000bb48f8790",
+          "table": "collection",
+          "spaceId": "a109235d-b5cb-4539-8360-23c02c18beea"
+        },
+        "table_block_column_order": [
+          "JDOo",
+          "=Y{a",
+          "cmy;",
+          "}b<{",
+          "c@T`",
+          "]BNC"
+        ],
+        "table_block_column_header": true
+      },
+      "created_time": 1755011487112,
+      "last_edited_time": 1755447847350,
+      "parent_id": "24d09f59-4b11-80ca-91d5-fb703caaec90",
+      "parent_table": "block",
+      "alive": true,
+      "space_id": "a109235d-b5cb-4539-8360-23c02c18beea",
+      "crdt_format_version": 1,
+      "crdt_data": {
+        "title": {
+          "r": "LK23jDUHBt2YK_zaxn28rg,\"start\",\"end\"",
+          "n": {
+            "LK23jDUHBt2YK_zaxn28rg,\"start\",\"end\"": {
+              "s": {
+                "x": "LK23jDUHBt2YK_zaxn28rg",
+                "i": [
+                  {
+                    "t": "s"
+                  },
+                  {
+                    "t": "e"
+                  }
+                ],
+                "l": ""
+              },
+              "c": []
+            }
+          }
+        }
+      }
+    },
+    "role": "reader",
+    "collection": {
+      "schema": {
+        "=Y{a": {
+          "name": "題目",
+          "type": "text"
+        },
+        "BHuP": {
+          "name": "考題來源科目",
+          "type": "select",
+          "options": [
+            {
+              "id": "WZG?",
+              "color": "red",
+              "value": "藥物分析與生藥學(含中藥學)",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "IgVN": {
+          "name": "考題關鍵字",
+          "type": "multi_select",
+          "options": [
+            {
+              "id": "bd3a436a-6264-4235-81d8-45ff739d5657",
+              "color": "purple",
+              "value": "xanthan gum",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "62fd49dc-166e-40be-b01e-41d119184d77",
+              "color": "brown",
+              "value": "acacia",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a5837205-1647-41d7-9206-813ab2babf75",
+              "color": "default",
+              "value": "guar gum",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "e5017c7c-4a5c-4abb-8868-3474d9e5ba4c",
+              "color": "gray",
+              "value": "tragacanth",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "3e611192-c4cd-42ae-a94e-0b45d4b6d161",
+              "color": "blue",
+              "value": "香莢蘭",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "aa6048c9-e6a4-4812-a1d2-5a3cce063864",
+              "color": "pink",
+              "value": "vanillin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "3b8b8d22-2657-4bf8-8d42-cb038c0b914b",
+              "color": "yellow",
+              "value": "aldehyde glycoside",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "f900629e-f63b-4a35-8064-30f73854e1c3",
+              "color": "red",
+              "value": "frangulin B",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "f05b80b5-b41b-4b5b-94e3-dd87bcdf8dd4",
+              "color": "green",
+              "value": "emodin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "14d8d6fa-86dd-4b59-8ba0-ce8adc3c7324",
+              "color": "orange",
+              "value": "cardenolide",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4fdb9731-cb15-4c6d-b047-25b1d65d047b",
+              "color": "gray",
+              "value": "bufadienolide",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "468c41f5-fa41-41e8-9e87-7faead6c4282",
+              "color": "default",
+              "value": "甘草",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ea27b2fc-bf1a-4524-87a8-570e7551b4a9",
+              "color": "orange",
+              "value": "saponin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "e307fe8f-0d9e-4bda-9a98-0df114a73f85",
+              "color": "blue",
+              "value": "alliin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b651f720-a680-41ed-ab91-753b91ba2dc6",
+              "color": "yellow",
+              "value": "cod liver oil",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9ae2a2d6-0055-4e5b-9088-17a04585e0bf",
+              "color": "gray",
+              "value": "EPA",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "2c060933-6263-4cd6-b01b-ec3d87d3fb4b",
+              "color": "pink",
+              "value": "DHA",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b45e8b8f-87fa-44bd-8c0f-0ddb5a2a2f50",
+              "color": "brown",
+              "value": "乳香",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "be249d8c-340e-460f-a6c8-0a7bf2ed0fb2",
+              "color": "purple",
+              "value": "α-boswellic acid",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "423c54c0-9c06-458e-a360-a50b7447ff5a",
+              "color": "red",
+              "value": "triterpenoid",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "0e556be9-8387-4bea-bc66-f13bce81220e",
+              "color": "orange",
+              "value": "anthraquinone glycoside",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "69db5b5e-2258-48a9-8b91-8e126b7b48fe",
+              "color": "gray",
+              "value": "citronellal",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "af4484de-6e86-4537-9630-8160c3ec5a38",
+              "color": "red",
+              "value": "linalool",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ccea2978-cc38-43e3-9747-47536234babe",
+              "color": "brown",
+              "value": "thymol",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "cd64fe8f-6468-4ca5-a2d5-acc084e3e908",
+              "color": "yellow",
+              "value": "thujone",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "234517de-a24c-42b0-8a36-78174b209b51",
+              "color": "yellow",
+              "value": "monoterpenoid",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "c105606b-d2c9-4b57-987d-8bffb9bd6206",
+              "color": "orange",
+              "value": "monocyclic monoterpenoid",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "321786ff-a5d0-4136-8b55-c77ee1de52c7",
+              "color": "green",
+              "value": "揮發油",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "83daa5b2-5675-4a7a-84ef-6a5fa7e05446",
+              "color": "red",
+              "value": "methoxsalen",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "03b494ce-9446-4e25-b00c-c727b0b29d45",
+              "color": "red",
+              "value": "furanocoumarin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "78ff0849-b2bf-40d1-91df-ea388a041ded",
+              "color": "yellow",
+              "value": "丁香",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "94c0cce6-10e8-4efd-af30-961a2668c552",
+              "color": "pink",
+              "value": "shikimic acid pathway",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "3ec1766e-4a22-44fc-9add-8da739860595",
+              "color": "default",
+              "value": "cinnamon oil",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ecc2b773-a8e3-4da2-9dfc-f81413336c08",
+              "color": "pink",
+              "value": "冬青油",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "27aa1973-cd8a-4d12-a3ff-800766965468",
+              "color": "red",
+              "value": "methyl salicylate",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "e33485e4-2263-44a7-8242-89c5fd1361a4",
+              "color": "red",
+              "value": "檸檬油",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "feacf1a6-bdb0-4fc7-a77a-9d9d7164bffc",
+              "color": "red",
+              "value": "α-pinene",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "25615dc5-23d1-453d-980d-60031c9a369e",
+              "color": "green",
+              "value": "松節油",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "298450dc-b57e-4a1b-b83b-388452cfba33",
+              "color": "red",
+              "value": "桉葉油",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "11cac0d4-aa31-4750-b552-43cb1a171172",
+              "color": "pink",
+              "value": "cineole",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "eaeccfe1-a153-4224-baeb-3eafc46b0daf",
+              "color": "pink",
+              "value": "nicotine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "53295c86-5aed-4a1f-ab9e-41aa6d613e0e",
+              "color": "default",
+              "value": "嗎啡",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "e448a5ea-7430-441e-a664-0968949c67aa",
+              "color": "red",
+              "value": "quinine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "6e6d43d3-2288-4d07-9f7c-9ed889de9c0a",
+              "color": "default",
+              "value": "hydrastine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "01bccb13-23a8-4365-a9ca-606564e7bbe4",
+              "color": "gray",
+              "value": "tubocurarine chloride",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "f0844bc3-4901-4469-9845-ad6c8292a3c9",
+              "color": "blue",
+              "value": "strychnine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "aee53cac-de2b-4e06-9455-346ed827f88c",
+              "color": "gray",
+              "value": "pyridine-piperidine類生物鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "88ac98c8-f334-4aec-bba8-904d2eb9bb40",
+              "color": "green",
+              "value": "jaborandi",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "d3759365-642b-40b8-aec3-dbd5460a2146",
+              "color": "yellow",
+              "value": "tobacco",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "2b82bc65-c260-48e1-b519-197732f21385",
+              "color": "yellow",
+              "value": "lobelia",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "1a969712-6a66-4cee-924a-71d4bd47e9bc",
+              "color": "blue",
+              "value": "areca",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "66957468-d0a5-4a26-b17b-ee9440a38720",
+              "color": "blue",
+              "value": "quinoline",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9e892519-5286-4983-b74a-97b047d5341c",
+              "color": "yellow",
+              "value": "caffeine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4d6e698b-2276-4a00-9fb7-3d242706ec7c",
+              "color": "gray",
+              "value": "cinchonine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4a28cf72-d5e0-429a-8779-db29924c9246",
+              "color": "default",
+              "value": "codeine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "fa5fc146-e240-43d1-8195-ae6177ba3398",
+              "color": "orange",
+              "value": "colchicine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "90a98bcb-16e4-4575-b1be-9029ce56a814",
+              "color": "purple",
+              "value": "paraguay tea",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a74b5f67-881c-4c23-a21d-4a059219e251",
+              "color": "green",
+              "value": "Ilex paraguariensis",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "300fb07e-0ef6-4a1f-bbab-4df90bca13f3",
+              "color": "blue",
+              "value": "peyote",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "7276957e-c0d8-44d5-aed7-7e93f7165a0a",
+              "color": "default",
+              "value": "Lophophora williamsii",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ec6ccbf9-3f4b-476e-8f94-6f5112910d16",
+              "color": "default",
+              "value": "coca",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "2e02f0e1-e8b7-44bb-9f30-f27ca4fa2f3d",
+              "color": "orange",
+              "value": "Erythoxylum coca",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "cf2dd4bb-f6d4-43f4-a672-37b1caca2f38",
+              "color": "purple",
+              "value": "blood root",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9af462b6-e592-4c5b-8040-eca127fdbabd",
+              "color": "purple",
+              "value": "Rauvolfia serpentina",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "23262209-6148-42de-a48d-b38b39d2428b",
+              "color": "gray",
+              "value": "ergotamine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "968e7da6-35b7-4750-8578-847152d2c767",
+              "color": "purple",
+              "value": "黃柏",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "5cdc4dfd-0053-47e9-bfc5-d579f9dc5fb4",
+              "color": "green",
+              "value": "知母",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "35c38bf2-5b25-467e-84ef-01d5bfd5665e",
+              "color": "pink",
+              "value": "阿膠",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "66df5814-065b-4276-9819-07a00d9605b3",
+              "color": "blue",
+              "value": "黨參",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b9f80319-a388-4a11-81bc-4412340576ce",
+              "color": "pink",
+              "value": "龜板",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "c8e310d4-9352-4f09-bbc9-a832b85f5e67",
+              "color": "orange",
+              "value": "遠志",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "f778936a-4c67-4baa-a9de-48a6fa6205b2",
+              "color": "purple",
+              "value": "酸棗仁",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "170a6ec1-1746-4edd-9d97-ae5beb5ad4ad",
+              "color": "yellow",
+              "value": "安神",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "da25d53e-8ef2-4920-ab50-e26b026dbe74",
+              "color": "orange",
+              "value": "北板藍根",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "c1521a26-b1a3-4048-90c1-8a56ac172d1d",
+              "color": "purple",
+              "value": "清熱解毒",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "cd675400-f47d-4b3b-bfd0-616f5bd0e293",
+              "color": "yellow",
+              "value": "金銀花",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9d7c0d88-def7-4f65-b07b-c78bc6d6cdc3",
+              "color": "red",
+              "value": "利水滲濕",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b19da584-cff8-41a8-8a69-77ec4acf23b4",
+              "color": "red",
+              "value": "柴胡",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "c135bcb1-e0c4-49d7-b473-66b1983f3c52",
+              "color": "purple",
+              "value": "辛涼解表",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ee3b4b98-9266-40ef-b181-af92296ee36b",
+              "color": "blue",
+              "value": "saikosaponin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "52ba6372-703e-4e0c-a778-2dbd757079ac",
+              "color": "blue",
+              "value": "saikosaponin A",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9eb99c8b-f060-4b28-8740-57e0c3bbffb8",
+              "color": "orange",
+              "value": "saikosaponin D",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "ce50172e-cda8-49a4-8f5a-9b871420755f",
+              "color": "pink",
+              "value": "荊芥",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "411d15a6-5044-4777-9537-6e676897528f",
+              "color": "blue",
+              "value": "解表藥",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "1ea1f80c-4d65-4aa2-b2a7-9aa209f9db0d",
+              "color": "brown",
+              "value": "d-menthone",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "45208a67-f9cb-4631-97b6-407dab2ddccf",
+              "color": "blue",
+              "value": "厚朴",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "37b66aff-fd95-4df3-8aaf-ee93011f04bf",
+              "color": "purple",
+              "value": "magnolol",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "2c4b3ccf-1187-408d-93f8-1467be296d21",
+              "color": "default",
+              "value": "lignan",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b153d132-dcff-4297-bb91-e4cb8f1b4a52",
+              "color": "yellow",
+              "value": "黃連",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4254626a-044d-43f8-9dd2-4bf3e77ffaf6",
+              "color": "orange",
+              "value": "清熱瀉火",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "d8bc5e38-4947-4752-b476-2f08d515e33c",
+              "color": "orange",
+              "value": "黃連鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "8e6cb48b-15c7-4afc-b863-54ef19c1f416",
+              "color": "purple",
+              "value": "小蘗鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4e7cc04a-ca25-4452-b270-c2823ab76f0b",
+              "color": "pink",
+              "value": "甲基黃連鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b5c9670c-8dc9-46f9-a0c4-e05e3e444cfc",
+              "color": "default",
+              "value": "掌葉防己鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a54cdcb8-77af-4364-8269-e8d00a38ae3a",
+              "color": "pink",
+              "value": "coptisine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "1cdca48e-16e4-4c89-971a-159268bbec27",
+              "color": "orange",
+              "value": "berberine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "c04da0c0-8519-48b9-8b9a-7e9ef39860e3",
+              "color": "red",
+              "value": "worenine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "5f0b3f8b-6c89-472f-8626-ab7ac2bdb6b5",
+              "color": "yellow",
+              "value": "palmatine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a28e14f6-1d71-42ab-ba40-757cba3b4c68",
+              "color": "pink",
+              "value": "化痰",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "cf45e267-df58-45dc-bda6-077c997220fe",
+              "color": "purple",
+              "value": "Pinelliae Rhizoma",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "1eee1a7e-4412-4e52-b9c0-c6688ca7be38",
+              "color": "green",
+              "value": "ephedrine",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "d9e78eae-76fb-42e1-9906-f3e6754ba9b8",
+              "color": "orange",
+              "value": "Platycodonis Radix",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "718befd8-d5c6-4c98-85c5-075c77389709",
+              "color": "purple",
+              "value": "kikyo saponins",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b75cb603-168a-4f63-badc-a908ead7c370",
+              "color": "blue",
+              "value": "Inulae Flos",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "cb1de234-6976-43a4-8efe-da7fc8bcbfb1",
+              "color": "gray",
+              "value": "arctiin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "8d5e61a9-9e08-46d1-ad93-18fe828fe4e9",
+              "color": "blue",
+              "value": "Sterculiae Lychnophorae Semen",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "46aa7de1-57d9-4d84-b6c2-9e4ed2e39076",
+              "color": "brown",
+              "value": "bassorin",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "0ad1031e-9b8f-406c-b49e-a4c94c1dac91",
+              "color": "default",
+              "value": "牛膝",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a1de4d5b-1bb4-4c2d-b5d0-46baad86dce2",
+              "color": "orange",
+              "value": "水蛭",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "734331fc-a3af-4907-bee8-e814a456fdc5",
+              "color": "red",
+              "value": "射干",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "72025fa8-b3f4-43cc-b20b-9175e2ea7f24",
+              "color": "yellow",
+              "value": "麥芽",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a7be7828-e199-4efa-80a4-ec9ca78779c5",
+              "color": "blue",
+              "value": "蘆薈",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "39469d67-c82d-4a60-ab4c-0cd19363aa8a",
+              "color": "red",
+              "value": "秦艽",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "06e7cb62-b803-4216-8b30-998f0c4087df",
+              "color": "default",
+              "value": "瀉下焦濕熱",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "af62a1b9-a36f-4911-9256-f688e73d56bb",
+              "color": "red",
+              "value": "isoquinoline類生物鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "81204b3f-dfd8-4e55-9504-5d187aa5a304",
+              "color": "blue",
+              "value": "梔子",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "96c09d5f-ebc7-4b51-a134-e5d465d726b7",
+              "color": "blue",
+              "value": "苦參",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "82448bcf-da44-4139-a31a-4455e3a2fd7d",
+              "color": "default",
+              "value": "杜仲",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9a4df5ec-6df9-4b46-9140-99f661adb3be",
+              "color": "green",
+              "value": "蒲公英",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9dac63c8-50ad-4043-90eb-27c5c6b98916",
+              "color": "gray",
+              "value": "通淋",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "05f63872-e805-4183-9016-759070bb23b3",
+              "color": "blue",
+              "value": "治乳癰",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "99894eda-b7e1-4ed1-899d-47357558ec36",
+              "color": "purple",
+              "value": "止嘔",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "5e8cb0af-787d-4a31-89aa-dd2f92be7a99",
+              "color": "blue",
+              "value": "治疔毒",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "KFaJ": {
+          "name": "考題類型",
+          "type": "select",
+          "options": [
+            {
+              "id": "f63ca702-42ec-4aa7-951e-d735396c1bf3",
+              "color": "pink",
+              "value": "基源",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "4349edb9-c827-40eb-a006-6bc45ac33b50",
+              "color": "default",
+              "value": "藥用化學成分個論",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "31f113e0-8387-43a2-bce2-da22866818d3",
+              "color": "yellow",
+              "value": "化學結構緒論",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "0310e938-e8b1-4ff0-9000-b882b770befc",
+              "color": "purple",
+              "value": "生合成",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "dc7ff4c1-7509-4632-af54-42526035bcb7",
+              "color": "orange",
+              "value": "藥理活性",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "43f4459d-dcfc-4719-9343-4db020627c56",
+              "color": "red",
+              "value": "中藥緒論",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "a60cbc7f-a834-489f-8b91-2a0f8091a53b",
+              "color": "blue",
+              "value": "中藥基源",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "8fe75d67-9ef0-42a1-a51d-475d3e65f95b",
+              "color": "brown",
+              "value": "中藥成分個論",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "61f596c3-e150-4ee5-aa3a-a274b4fa039f",
+              "color": "gray",
+              "value": "中藥藥理活性",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "3f153d4c-a9a3-4251-98b3-b59b5ee21e10",
+              "color": "green",
+              "value": "中藥功效分類",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "MPi}": {
+          "name": "正確答案",
+          "type": "select",
+          "options": [
+            {
+              "id": "30758a9d-9e75-4e8c-b4d3-8d92d6b01ae9",
+              "color": "gray",
+              "value": "A",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "66a35d7b-e18d-441d-a6e7-909e71064ef8",
+              "color": "purple",
+              "value": "B",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "666be239-d08c-44b9-becb-f8b817fe2d79",
+              "color": "default",
+              "value": "C",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "30fb43d0-f8ac-479a-8b8b-0e890bf32d73",
+              "color": "blue",
+              "value": "D",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "]BNC": {
+          "name": "選項D",
+          "type": "text"
+        },
+        "c@T`": {
+          "name": "選項C",
+          "type": "text"
+        },
+        "cmy;": {
+          "name": "選項A",
+          "type": "text"
+        },
+        "oIKR": {
+          "name": "考題單元",
+          "type": "select",
+          "options": [
+            {
+              "id": "260ccebe-80d7-4d1b-a588-f9eeca7975eb",
+              "color": "green",
+              "value": "緒論",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "b62977cd-a3c8-436d-8d37-f05fda3d071a",
+              "color": "blue",
+              "value": "多醣",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "98942b37-200f-44e2-bec1-f4096d27b375",
+              "color": "default",
+              "value": "配醣體",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "d410b755-333d-4723-9991-8ad3a145562c",
+              "color": "gray",
+              "value": "脂質",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "644ae059-648a-4e60-ad61-91de1f315126",
+              "color": "brown",
+              "value": "萜類",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "9dec608a-321f-452e-98bf-085843526ee7",
+              "color": "yellow",
+              "value": "苯丙烷類",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "d0699594-4493-4fc0-b0fd-56198f5ac164",
+              "color": "orange",
+              "value": "生物鹼",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "2ceb5404-06bd-401b-9c70-5ba2644add8d",
+              "color": "red",
+              "value": "中藥",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            },
+            {
+              "id": "8eaa7798-44a2-4b89-8b0c-f9adaf7f5a4a",
+              "color": "purple",
+              "value": "中藥(緒論)",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "|H^?": {
+          "name": "考題年份",
+          "type": "select",
+          "options": [
+            {
+              "id": "PYLD",
+              "color": "red",
+              "value": "114-1",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "|mRo": {
+          "name": "考題科目",
+          "type": "select",
+          "options": [
+            {
+              "id": "1f854135-6afb-4b39-971e-144f6fb6a855",
+              "color": "orange",
+              "value": "生藥學(含中藥學)",
+              "collectionIds": [
+                "24d09f59-4b11-803b-aae2-000bb48f8790"
+              ]
+            }
+          ]
+        },
+        "}b<{": {
+          "name": "選項B",
+          "type": "text"
+        },
+        "title": {
+          "name": "題號",
+          "type": "title"
+        }
+      },
+      "types": [
+        {
+          "id": "24d09f59-4b11-8090-8948-000ccd30d2ef",
+          "version": 127,
+          "type": "table",
+          "format": {
+            "table_properties": [
+              {
+                "width": 105,
+                "visible": true,
+                "property": "|H^?"
+              },
+              {
+                "width": 124,
+                "visible": true,
+                "property": "BHuP"
+              },
+              {
+                "width": 100,
+                "visible": true,
+                "property": "title"
+              },
+              {
+                "width": 227,
+                "visible": true,
+                "property": "=Y{a"
+              },
+              {
+                "width": 100,
+                "visible": true,
+                "property": "cmy;"
+              },
+              {
+                "width": 100,
+                "visible": true,
+                "property": "}b<{"
+              },
+              {
+                "width": 100,
+                "visible": true,
+                "property": "c@T`"
+              },
+              {
+                "width": 200,
+                "visible": true,
+                "property": "]BNC"
+              },
+              {
+                "width": 100,
+                "visible": true,
+                "property": "MPi}"
+              },
+              {
+                "width": 200,
+                "visible": true,
+                "property": "|mRo"
+              },
+              {
+                "width": 124,
+                "visible": true,
+                "property": "oIKR"
+              },
+              {
+                "width": 429,
+                "visible": true,
+                "property": "IgVN"
+              },
+              {
+                "width": 284,
+                "visible": true,
+                "property": "KFaJ"
+              }
+            ],
+            "collection_pointer": {
+              "id": "24d09f59-4b11-803b-aae2-000bb48f8790",
+              "table": "collection",
+              "spaceId": "a109235d-b5cb-4539-8360-23c02c18beea"
+            },
+            "table_frozen_column_index": -1,
+            "inline_collection_first_load_limit": {
+              "type": "load_limit",
+              "limit": 100
+            }
+          },
+          "parent_id": "24d09f59-4b11-8085-b8cc-c04b910e7ad3",
+          "parent_table": "block",
+          "alive": true,
+          "page_sort": [
+            "24d09f59-4b11-8059-82f0-efa6a7b7fd2a",
+            "24d09f59-4b11-80b5-a0e3-f386a89acbfa",
+            "24d09f59-4b11-80a1-ae02-c05849a0cda2",
+            "24d09f59-4b11-80fa-a46e-cd1896ed2948",
+            "24d09f59-4b11-80d2-9a0f-eb6937a07018",
+            "24d09f59-4b11-80e9-aac7-f8f08dc7d49c",
+            "24d09f59-4b11-808c-9d3b-c43367e3891e",
+            "24d09f59-4b11-8076-97b9-cb7a831a7748",
+            "24d09f59-4b11-8069-9f30-cc3bfb379057",
+            "24d09f59-4b11-8054-9d68-f5aaa1d251bb",
+            "24d09f59-4b11-80f5-be39-dc5cb6b0c0a0",
+            "24d09f59-4b11-8086-a2d5-dc2212872346",
+            "24d09f59-4b11-801d-a255-cbebca70ec92",
+            "24d09f59-4b11-8075-afc4-f055e273c9c1",
+            "24d09f59-4b11-8051-b275-f256f6ec634e",
+            "24d09f59-4b11-80a7-8c0c-cae761e2d441",
+            "24d09f59-4b11-80f8-add8-c5ce4e07acc4",
+            "24d09f59-4b11-80e3-9e9e-f4c4e4afff09",
+            "24d09f59-4b11-8000-94fb-d927f97d19e6",
+            "24d09f59-4b11-803e-935b-cacb3b2f5fe7",
+            "24d09f59-4b11-8025-9c85-f3c846897f8b",
+            "24d09f59-4b11-8060-9a2e-deb5d981774b",
+            "24d09f59-4b11-8002-8167-db7c02aad0d6",
+            "24d09f59-4b11-80ba-a2d0-c3508c3ecb1a",
+            "24d09f59-4b11-80e1-b2e9-eb1c5f6662d5",
+            "24d09f59-4b11-809b-8470-e7a8a23bb190",
+            "24d09f59-4b11-80d6-b84e-f4d2be654d35",
+            "24d09f59-4b11-803c-9831-edaf261a81c2",
+            "24d09f59-4b11-806b-860d-fd9b09231a1e",
+            "24d09f59-4b11-804b-be14-fbe32b7a1c40",
+            "24d09f59-4b11-807b-9dfe-f3aafd7911cc",
+            "24d09f59-4b11-8052-b7c3-e1dde93d589f",
+            "24d09f59-4b11-802a-aee7-dad20eb1d802",
+            "24d09f59-4b11-8062-a703-ff42bfac6344",
+            "24d09f59-4b11-80d8-8862-d31a0ee1a313",
+            "24d09f59-4b11-80e3-ba2f-c0400de546fd",
+            "24d09f59-4b11-8078-8aa5-c659f008c827",
+            "24d09f59-4b11-8066-82a5-d2d91e612d5f",
+            "24d09f59-4b11-80e3-91e6-f5759d3ae4d5",
+            "24d09f59-4b11-80c8-b430-fb1b1896f06d",
+            "24d09f59-4b11-80aa-97a0-ebd3d20f81be",
+            "24d09f59-4b11-80cf-a019-d48c987274c2",
+            "24d09f59-4b11-80a3-90bf-f73f2781c8d3",
+            "24d09f59-4b11-80bd-b604-d939b803184d",
+            "24d09f59-4b11-80f6-9703-e82c0a87db9a",
+            "24d09f59-4b11-80b0-971d-d469228f780a",
+            "24d09f59-4b11-80f3-acc6-c37f5d6b0052",
+            "24d09f59-4b11-80df-a963-fcd541555cb0",
+            "24d09f59-4b11-80ad-9e0a-c349cd4706e6",
+            "24d09f59-4b11-8071-913a-d38b11133dce",
+            "24d09f59-4b11-8077-90df-f5a9ff6f5abf",
+            "24d09f59-4b11-8006-8fa5-e3637ff7c57a",
+            "24d09f59-4b11-80e3-8719-e7204232cb1b",
+            "24d09f59-4b11-80b4-85f0-d0a8c6b56390",
+            "24d09f59-4b11-80cf-bea3-c06dd192d9ff",
+            "24d09f59-4b11-8060-b605-ebd656f1bf88",
+            "24d09f59-4b11-806c-896c-f431109a758f",
+            "24d09f59-4b11-8058-ad1f-eaacc9fca11d",
+            "24d09f59-4b11-8008-a0d1-febf4f7f3dd8",
+            "24d09f59-4b11-8049-b4f6-fa4be71b89ae",
+            "24d09f59-4b11-80c2-93d9-e1dfe12221ad",
+            "24d09f59-4b11-80d1-8675-cd7efba34fa5",
+            "24d09f59-4b11-80f3-b58b-dad788550529",
+            "24d09f59-4b11-8015-9493-c5dae44073c1",
+            "24d09f59-4b11-8002-a756-eadbc9fd3177",
+            "24d09f59-4b11-80fb-af55-e235c2a0434e",
+            "24d09f59-4b11-80d8-95af-daa1b4bbcd37",
+            "24d09f59-4b11-8085-830d-cc1a0ced7199",
+            "24d09f59-4b11-806e-943a-e3de923b8253",
+            "24d09f59-4b11-8029-8147-dd634a32d481",
+            "24d09f59-4b11-8075-ab13-f69956d93c62",
+            "24d09f59-4b11-80f8-9d66-d11e4e161092",
+            "24d09f59-4b11-805d-87d5-d2c3863f2ece",
+            "24d09f59-4b11-80a6-b6ff-f4c05a9941b3",
+            "24d09f59-4b11-809e-970e-c2a332e74f23",
+            "24d09f59-4b11-808a-bf43-da7265f3efcd",
+            "24d09f59-4b11-8083-94ba-c2cb39334d55",
+            "24d09f59-4b11-804f-9130-c6c9db80f314",
+            "24d09f59-4b11-8011-8207-dd8fb71475aa",
+            "24d09f59-4b11-8040-a569-d98c5ee0e235",
+            "24d09f59-4b11-805b-8b67-f67476167df5"
+          ],
+          "space_id": "a109235d-b5cb-4539-8360-23c02c18beea",
+          "created_time": 1755011496495,
+          "last_edited_time": 1755447850046,
+          "created_by_table": "notion_user",
+          "created_by_id": "2f9ef842-aca2-41fa-9c27-974b6c444216"
+        }
+      ],
+      "data": [
+        {
+          "id": "24d09f59-4b11-80cf-a019-d48c987274c2",
+          "題目": [
+            [
+              "下列何者通常不視為藥用植物的inert constituents？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "cutin"
+            ]
+          ],
+          "選項C": [
+            [
+              "resins"
+            ]
+          ],
+          "選項A": [
+            [
+              "suberin"
+            ]
+          ],
+          "考題單元": [
+            [
+              "緒論"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "cellulose"
+            ]
+          ],
+          "題號": [
+            [
+              "41"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80a3-90bf-f73f2781c8d3",
+          "題目": [
+            [
+              "下列何種多醣其基原植物之科別不屬於豆科？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "xanthan gum,acacia,guar gum,tragacanth"
+            ]
+          ],
+          "考題類型": [
+            [
+              "基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "tragacanth"
+            ]
+          ],
+          "選項C": [
+            [
+              "guar gum"
+            ]
+          ],
+          "選項A": [
+            [
+              "xanthan gum"
+            ]
+          ],
+          "考題單元": [
+            [
+              "多醣"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "acacia"
+            ]
+          ],
+          "題號": [
+            [
+              "42"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80bd-b604-d939b803184d",
+          "題目": [
+            [
+              "關於香莢蘭的敘述，下列何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "香莢蘭,vanillin,aldehyde glycoside"
+            ]
+          ],
+          "考題類型": [
+            [
+              "基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "lignin可作為製備vanillin之原料"
+            ]
+          ],
+          "選項C": [
+            [
+              "其主要成分vanillin係一種aldehyde glycoside"
+            ]
+          ],
+          "選項A": [
+            [
+              "基原植物之一為Vanilla tahitensis"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "使用部位為充分生長的未成熟果實"
+            ]
+          ],
+          "題號": [
+            [
+              "43"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80f6-9703-e82c0a87db9a",
+          "題目": [
+            [
+              "Frangulin B水解後可得到emodin及下列何種單醣？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "frangulin B,emodin,anthraquinone glycoside"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "xylose"
+            ]
+          ],
+          "選項C": [
+            [
+              "glucose"
+            ]
+          ],
+          "選項A": [
+            [
+              "apiose"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "rhamnose"
+            ]
+          ],
+          "題號": [
+            [
+              "44"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80b0-971d-d469228f780a",
+          "題目": [
+            [
+              "關於cardenolide與bufadienolide之敘述，下列何者正確？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "cardenolide,bufadienolide"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "兩者之C/D環連接處皆為cis-configuration"
+            ]
+          ],
+          "選項C": [
+            [
+              "第17位取代基皆為α-form"
+            ]
+          ],
+          "選項A": [
+            [
+              "主骨架皆為23個碳"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "第17位皆有α,β-unsaturated 5-membered lactone ring取代基"
+            ]
+          ],
+          "題號": [
+            [
+              "45"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80f3-acc6-c37f5d6b0052",
+          "題目": [
+            [
+              "關於甘草的敘述，下列何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "甘草"
+            ]
+          ],
+          "考題類型": [
+            [
+              "基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "作用：demulcent、expectorant、flavoring agent"
+            ]
+          ],
+          "選項C": [
+            [
+              "成分：pentacyclic triterpenoid saponins及flavonoids"
+            ]
+          ],
+          "選項A": [
+            [
+              "Spanish licorice基原植物：Glycyrrhiza uralensis（Fabaceae）"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "採集時間：秋天"
+            ]
+          ],
+          "題號": [
+            [
+              "46"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80df-a963-fcd541555cb0",
+          "題目": [
+            [
+              "有關saponin之敘述，下列何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "saponin"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "sapogenin之生合成主要經由mevalonic acid路徑"
+            ]
+          ],
+          "選項C": [
+            [
+              "醣基主要接在sapogenin之第3位碳上"
+            ]
+          ],
+          "選項A": [
+            [
+              "振盪後產生持續性的泡沫"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "sapogenin通常為steroids及diterpenoids兩類"
+            ]
+          ],
+          "題號": [
+            [
+              "47"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80ad-9e0a-c349cd4706e6",
+          "題目": [
+            [
+              "下列有關alliin之敘述，何者正確？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "alliin"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "可由(Z)-ajoene合成"
+            ]
+          ],
+          "選項C": [
+            [
+              "經alliinase分解後再轉變成allicin"
+            ]
+          ],
+          "選項A": [
+            [
+              "具刺激性味道"
+            ]
+          ],
+          "考題單元": [
+            [
+              "配醣體"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "具sulfide結構"
+            ]
+          ],
+          "題號": [
+            [
+              "48"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8071-913a-d38b11133dce",
+          "題目": [
+            [
+              "Cod liver oil所含EPA和DHA的化學結構中，分別有幾個雙鍵？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "cod liver oil,EPA,DHA"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "5；6"
+            ]
+          ],
+          "選項C": [
+            [
+              "4；5"
+            ]
+          ],
+          "選項A": [
+            [
+              "1；2"
+            ]
+          ],
+          "考題單元": [
+            [
+              "脂質"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "2；3"
+            ]
+          ],
+          "題號": [
+            [
+              "49"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8077-90df-f5a9ff6f5abf",
+          "題目": [
+            [
+              "中藥乳香所含之α-boswellic acid（如下圖）屬於下列何類化學結構？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "乳香,α-boswellic acid,triterpenoid"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "triterpenoids"
+            ]
+          ],
+          "選項C": [
+            [
+              "diterpenoids"
+            ]
+          ],
+          "選項A": [
+            [
+              "tetraterpenoids"
+            ]
+          ],
+          "考題單元": [
+            [
+              "萜類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "steroids"
+            ]
+          ],
+          "題號": [
+            [
+              "50"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8006-8fa5-e3637ff7c57a",
+          "題目": [
+            [
+              "下列生藥成分何者歸屬於單環單萜類（monocyclic monoterpenoids）？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "citronellal,linalool,thymol,thujone,monoterpenoid,monocyclic monoterpenoid"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "thujone"
+            ]
+          ],
+          "選項C": [
+            [
+              "thymol"
+            ]
+          ],
+          "選項A": [
+            [
+              "citronellal"
+            ]
+          ],
+          "考題單元": [
+            [
+              "萜類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "linalool"
+            ]
+          ],
+          "題號": [
+            [
+              "51"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80e3-8719-e7204232cb1b",
+          "題目": [
+            [
+              "下列有關揮發油（volatile oil）之敘述，何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "揮發油"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "不易酸敗"
+            ]
+          ],
+          "選項C": [
+            [
+              "可溶於乙醇"
+            ]
+          ],
+          "選項A": [
+            [
+              "具高折射率"
+            ]
+          ],
+          "考題單元": [
+            [
+              "萜類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "一般利用高效液相層析法分析"
+            ]
+          ],
+          "題號": [
+            [
+              "52"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80b4-85f0-d0a8c6b56390",
+          "題目": [
+            [
+              "Methoxsalen之化學結構含有下列何種官能基？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "methoxsalen,furanocoumarin"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "醯胺基"
+            ]
+          ],
+          "選項C": [
+            [
+              "內酯基"
+            ]
+          ],
+          "選項A": [
+            [
+              "羥基"
+            ]
+          ],
+          "考題單元": [
+            [
+              "苯丙烷類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "羧基"
+            ]
+          ],
+          "題號": [
+            [
+              "53"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80cf-bea3-c06dd192d9ff",
+          "題目": [
+            [
+              "下列何者為丁香基原植物之科別？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "丁香,揮發油"
+            ]
+          ],
+          "考題類型": [
+            [
+              "基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "Lauraceae"
+            ]
+          ],
+          "選項C": [
+            [
+              "Labiatae"
+            ]
+          ],
+          "選項A": [
+            [
+              "Oleaceae"
+            ]
+          ],
+          "考題單元": [
+            [
+              "萜類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "Myrtaceae"
+            ]
+          ],
+          "題號": [
+            [
+              "54"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8060-b605-ebd656f1bf88",
+          "題目": [
+            [
+              "下列有關苯基丙烷類成分之生合成順序，何者正確？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "shikimic acid pathway"
+            ]
+          ],
+          "考題類型": [
+            [
+              "生合成"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "tyrosine → phenylpyruvic acid"
+            ]
+          ],
+          "選項C": [
+            [
+              "shikimic acid → p-coumaric acid"
+            ]
+          ],
+          "選項A": [
+            [
+              "cinnamic acid → prephenic acid"
+            ]
+          ],
+          "考題單元": [
+            [
+              "苯丙烷類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "phenylalanine → chorismic acid"
+            ]
+          ],
+          "題號": [
+            [
+              "55"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-806c-896c-f431109a758f",
+          "題目": [
+            [
+              "下列何者為cinnamon oil之主要成分？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "cinnamon oil"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "[化學結構D]"
+            ]
+          ],
+          "選項C": [
+            [
+              "[化學結構C]"
+            ]
+          ],
+          "選項A": [
+            [
+              "[化學結構A]"
+            ]
+          ],
+          "考題單元": [
+            [
+              "苯丙烷類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "[化學結構B]"
+            ]
+          ],
+          "題號": [
+            [
+              "56"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8058-ad1f-eaacc9fca11d",
+          "題目": [
+            [
+              "下列有關揮發油－成分－生合成途徑的配對，何者正確？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "冬青油,methyl salicylate,檸檬油,α-pinene,松節油,thymol,桉葉油,cineole"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "桉葉油（eucalyptus oil）－cineole－shikimic acid-phenylpropanoid pathway"
+            ]
+          ],
+          "選項C": [
+            [
+              "松節油（turpentine oil）－thymol－acetate-mevalonic acid pathway"
+            ]
+          ],
+          "選項A": [
+            [
+              "冬青油（wintergreen oil）－methyl salicylate－shikimic acid-phenylpropanoid pathway"
+            ]
+          ],
+          "考題單元": [
+            [
+              "萜類"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "檸檬油（lemon oil）－α-pinene－acetate-mevalonic acid pathway"
+            ]
+          ],
+          "題號": [
+            [
+              "57"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8008-a0d1-febf4f7f3dd8",
+          "題目": [
+            [
+              "下列何者不是nicotine之生合成途徑中的化合物？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "nicotine"
+            ]
+          ],
+          "考題類型": [
+            [
+              "生合成"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "aspartic acid"
+            ]
+          ],
+          "選項C": [
+            [
+              "ornithine"
+            ]
+          ],
+          "選項A": [
+            [
+              "phenylalanine"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "quinolinic acid"
+            ]
+          ],
+          "題號": [
+            [
+              "58"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8049-b4f6-fa4be71b89ae",
+          "題目": [
+            [
+              "嗎啡類中樞鎮痛藥多數情況下具有的結構特徵，不包含下列何者？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "嗎啡"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "必須有羥基存在"
+            ]
+          ],
+          "選項C": [
+            [
+              "中心碳原子C-13與3級氮原子間相隔2個碳原子"
+            ]
+          ],
+          "選項A": [
+            [
+              "中心碳原子C-13為4級碳"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "中心碳原子C-13連接苯環"
+            ]
+          ],
+          "題號": [
+            [
+              "59"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80c2-93d9-e1dfe12221ad",
+          "題目": [
+            [
+              "會影響鈣離子在肌纖維內的分布，而具骨骼肌鬆弛作用的藥物是："
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "quinine,hydrastine,tubocurarine chloride,strychnine"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥理活性"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "strychnine"
+            ]
+          ],
+          "選項C": [
+            [
+              "tubocurarine chloride"
+            ]
+          ],
+          "選項A": [
+            [
+              "quinine"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "hydrastine"
+            ]
+          ],
+          "題號": [
+            [
+              "60"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80d1-8675-cd7efba34fa5",
+          "題目": [
+            [
+              "下列何種生藥之主要藥效成分不是pyridine-piperidine類生物鹼？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "pyridine-piperidine類生物鹼,jaborandi,tobacco,lobelia,areca"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "areca"
+            ]
+          ],
+          "選項C": [
+            [
+              "lobelia"
+            ]
+          ],
+          "選項A": [
+            [
+              "jaborandi"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "tobacco"
+            ]
+          ],
+          "題號": [
+            [
+              "61"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80f3-b58b-dad788550529",
+          "題目": [
+            [
+              "下列生物鹼何者具quinoline骨架？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "quinoline,caffeine,cinchonine,codeine,colchicine"
+            ]
+          ],
+          "考題類型": [
+            [
+              "化學結構緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "colchicine"
+            ]
+          ],
+          "選項C": [
+            [
+              "codeine"
+            ]
+          ],
+          "選項A": [
+            [
+              "caffeine"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "cinchonine"
+            ]
+          ],
+          "題號": [
+            [
+              "62"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8015-9493-c5dae44073c1",
+          "題目": [
+            [
+              "下列生藥與其基原植物之配對，何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "paraguay tea,Ilex paraguariensis,peyote,Lophophora williamsii,coca,Erythoxylum coca,blood root,Rauvolfia serpentina"
+            ]
+          ],
+          "考題類型": [
+            [
+              "基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "bloodroot－Rauvolfia serpentina"
+            ]
+          ],
+          "選項C": [
+            [
+              "coca－Erythroxylum coca"
+            ]
+          ],
+          "選項A": [
+            [
+              "paraguay tea－Ilex paraguariensis"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "peyote－Lophophora williamsii"
+            ]
+          ],
+          "題號": [
+            [
+              "63"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8002-a756-eadbc9fd3177",
+          "題目": [
+            [
+              "有關ergotamine之敘述，下列何者正確？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "ergotamine"
+            ]
+          ],
+          "考題類型": [
+            [
+              "藥用化學成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "常與theobromine併用治療偏頭痛"
+            ]
+          ],
+          "選項C": [
+            [
+              "屬於indole alkaloids類"
+            ]
+          ],
+          "選項A": [
+            [
+              "具有4個氮原子"
+            ]
+          ],
+          "考題單元": [
+            [
+              "生物鹼"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "易溶於水"
+            ]
+          ],
+          "題號": [
+            [
+              "64"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80fb-af55-e235c2a0434e",
+          "題目": [
+            [
+              "中藥黃柏與知母配伍能增強清熱療效，此為七情中的那一種配伍關係？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "黃柏,知母"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥緒論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "相惡"
+            ]
+          ],
+          "選項C": [
+            [
+              "相畏"
+            ]
+          ],
+          "選項A": [
+            [
+              "相須"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥(緒論)"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "相使"
+            ]
+          ],
+          "題號": [
+            [
+              "65"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80d8-95af-daa1b4bbcd37",
+          "題目": [
+            [
+              "中藥阿膠具有滋腎補陰作用，何者為其自古聞名之產地？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "阿膠"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "山東東阿縣"
+            ]
+          ],
+          "選項C": [
+            [
+              "甘肅岷縣"
+            ]
+          ],
+          "選項A": [
+            [
+              "河南懷慶"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "寧夏銀川"
+            ]
+          ],
+          "題號": [
+            [
+              "66"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8085-830d-cc1a0ced7199",
+          "題目": [
+            [
+              "中藥黨參（Codonopsis Radix）之基原植物係屬下列何種科別？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "黨參"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "繖形科"
+            ]
+          ],
+          "選項C": [
+            [
+              "唇形科"
+            ]
+          ],
+          "選項A": [
+            [
+              "五加科"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "桔梗科"
+            ]
+          ],
+          "題號": [
+            [
+              "67"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-806e-943a-e3de923b8253",
+          "題目": [
+            [
+              "中藥龜板中含有微量元素，以下列何者含量最豐富？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "龜板"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "鍶"
+            ]
+          ],
+          "選項C": [
+            [
+              "鋅"
+            ]
+          ],
+          "選項A": [
+            [
+              "銅"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "錳"
+            ]
+          ],
+          "題號": [
+            [
+              "68"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8029-8147-dd634a32d481",
+          "題目": [
+            [
+              "中藥遠志之基原植物為："
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "遠志"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥基源"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "Pueraria lobata"
+            ]
+          ],
+          "選項C": [
+            [
+              "Prunus armeniaca"
+            ]
+          ],
+          "選項A": [
+            [
+              "Polygala tenuifolia"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "Polygonum multiflorum"
+            ]
+          ],
+          "題號": [
+            [
+              "69"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8075-ab13-f69956d93c62",
+          "題目": [
+            [
+              "下列中藥與其效能分類之配對，何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "酸棗仁,安神,北板藍根,清熱解毒,金銀花,利水滲濕,柴胡,辛涼解表"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥功效分類"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "柴胡－辛涼解表藥"
+            ]
+          ],
+          "選項C": [
+            [
+              "金銀花－利水滲濕藥"
+            ]
+          ],
+          "選項A": [
+            [
+              "酸棗仁－安神藥"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "北板藍根－清熱解毒藥"
+            ]
+          ],
+          "題號": [
+            [
+              "70"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80f8-9d66-d11e4e161092",
+          "題目": [
+            [
+              "柴胡皂苷A及D（saikosaponins A及D）主要具有下列何種藥理作用？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "柴胡,saikosaponin,saikosaponin A,saikosaponin D"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥藥理活性"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "強心"
+            ]
+          ],
+          "選項C": [
+            [
+              "預防壓力性潰瘍"
+            ]
+          ],
+          "選項A": [
+            [
+              "保護腎臟"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "中樞神經興奮"
+            ]
+          ],
+          "題號": [
+            [
+              "71"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-805d-87d5-d2c3863f2ece",
+          "題目": [
+            [
+              "解表藥荊芥（Nepetae Herba）之主成分d-menthone，其結構屬於下列何種化學分類？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "荊芥,解表藥,d-menthone,monoterpenoid"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "triterpenoids"
+            ]
+          ],
+          "選項C": [
+            [
+              "sesquiterpenoids"
+            ]
+          ],
+          "選項A": [
+            [
+              "monoterpenoids"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "diterpenoids"
+            ]
+          ],
+          "題號": [
+            [
+              "72"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-80a6-b6ff-f4c05a9941b3",
+          "題目": [
+            [
+              "中藥厚朴所含成分magnolol之化學結構歸類為："
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "厚朴,magnolol,lignan"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "A"
+            ]
+          ],
+          "選項D": [
+            [
+              "coumarins"
+            ]
+          ],
+          "選項C": [
+            [
+              "flavonoids"
+            ]
+          ],
+          "選項A": [
+            [
+              "lignans"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "diterpenoids"
+            ]
+          ],
+          "題號": [
+            [
+              "73"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-809e-970e-c2a332e74f23",
+          "題目": [
+            [
+              "黃連為清熱瀉火的中藥，下列何者為其含量最多之生物鹼？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "黃連,清熱瀉火,黃連鹼,小蘗鹼,甲基黃連鹼,掌葉防己鹼,coptisine,berberine,worenine,palmatine"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "掌葉防己鹼（palmatine）"
+            ]
+          ],
+          "選項C": [
+            [
+              "甲基黃連鹼（worenine）"
+            ]
+          ],
+          "選項A": [
+            [
+              "黃連鹼（coptisine）"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "小檗鹼（berberine）"
+            ]
+          ],
+          "題號": [
+            [
+              "74"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-808a-bf43-da7265f3efcd",
+          "題目": [
+            [
+              "關於化痰中藥與其活性成分的配對，何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "化痰,Pinelliae Rhizoma,ephedrine,Platycodonis Radix,kikyo saponins,Inulae Flos,arctiin,Sterculiae Lychnophorae Semen,bassorin"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "Sterculiae Lychnophorae Semen－bassorin"
+            ]
+          ],
+          "選項C": [
+            [
+              "Inulae Flos－arctiin"
+            ]
+          ],
+          "選項A": [
+            [
+              "Pinelliae Rhizoma－ephedrine"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "Platycodonis Radix－kikyo saponins"
+            ]
+          ],
+          "題號": [
+            [
+              "75"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8083-94ba-c2cb39334d55",
+          "題目": [
+            [
+              "關於中藥牛膝之敘述，下列何者錯誤？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "牛膝"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥藥理活性"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "所含皂苷之苷元oleanolic acid（齊墩果酸），具預防化學性肝損傷功效"
+            ]
+          ],
+          "選項C": [
+            [
+              "所含皂素成分具避孕效果"
+            ]
+          ],
+          "選項A": [
+            [
+              "引諸藥下行、引火下行"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "具有血管收縮功效"
+            ]
+          ],
+          "題號": [
+            [
+              "76"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-804f-9130-c6c9db80f314",
+          "題目": [
+            [
+              "下列何者占水蛭乾重49％以上？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "水蛭"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "D"
+            ]
+          ],
+          "選項D": [
+            [
+              "amino acids"
+            ]
+          ],
+          "選項C": [
+            [
+              "steroids"
+            ]
+          ],
+          "選項A": [
+            [
+              "polypeptides"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "fatty acid esters"
+            ]
+          ],
+          "題號": [
+            [
+              "77"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8011-8207-dd8fb71475aa",
+          "題目": [
+            [
+              "下列何者大量服用具回乳作用，不適合哺乳期婦女使用？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "射干,麥芽,蘆薈,秦艽"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥藥理活性"
+            ]
+          ],
+          "正確答案": [
+            [
+              "B"
+            ]
+          ],
+          "選項D": [
+            [
+              "秦艽"
+            ]
+          ],
+          "選項C": [
+            [
+              "蘆薈"
+            ]
+          ],
+          "選項A": [
+            [
+              "射干"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "麥芽"
+            ]
+          ],
+          "題號": [
+            [
+              "78"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-8040-a569-d98c5ee0e235",
+          "題目": [
+            [
+              "具瀉下焦濕熱功用，且富含isoquinoline類生物鹼之中藥為："
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "瀉下焦濕熱,isoquinoline類生物鹼,梔子,苦參,黃柏,杜仲"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥成分個論"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "杜仲"
+            ]
+          ],
+          "選項C": [
+            [
+              "黃柏"
+            ]
+          ],
+          "選項A": [
+            [
+              "梔子"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "苦參"
+            ]
+          ],
+          "題號": [
+            [
+              "79"
+            ]
+          ]
+        },
+        {
+          "id": "24d09f59-4b11-805b-8b67-f67476167df5",
+          "題目": [
+            [
+              "下列何者非中藥蒲公英之功用或主治？"
+            ]
+          ],
+          "考題來源科目": [
+            [
+              "藥物分析與生藥學(含中藥學)"
+            ]
+          ],
+          "考題關鍵字": [
+            [
+              "蒲公英,通淋,治乳癰,止嘔,治疔毒"
+            ]
+          ],
+          "考題類型": [
+            [
+              "中藥功效分類"
+            ]
+          ],
+          "正確答案": [
+            [
+              "C"
+            ]
+          ],
+          "選項D": [
+            [
+              "治疔毒"
+            ]
+          ],
+          "選項C": [
+            [
+              "止嘔"
+            ]
+          ],
+          "選項A": [
+            [
+              "通淋"
+            ]
+          ],
+          "考題單元": [
+            [
+              "中藥"
+            ]
+          ],
+          "考題年份": [
+            [
+              "114-1"
+            ]
+          ],
+          "考題科目": [
+            [
+              "生藥學(含中藥學)"
+            ]
+          ],
+          "選項B": [
+            [
+              "治乳癰"
+            ]
+          ],
+          "題號": [
+            [
+              "80"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
